@@ -26,6 +26,6 @@ jobs:
         with:
           repository: SSDENGI/github-actions-course-example-e2
           ref: main
-          token: ${{ secrets.GH_TOKEN }}
+          token: ${{ secrets.token }}
       - name: list files
         run: ls -la
