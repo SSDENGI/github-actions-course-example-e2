@@ -7,6 +7,10 @@ on:
         description: 'Name to greet'
         type: string
         required: true
+    secrets:
+      token:
+        description: "access token"
+        required: true
 jobs:
   greet:
     runs-on: ubuntu-latest
@@ -22,5 +26,6 @@ jobs:
         with:
           repository: SSDENGI/github-actions-course-example-e2
           ref: main
+          token: ${{secrets.token}}
       - name: list files
         run: ls -la
