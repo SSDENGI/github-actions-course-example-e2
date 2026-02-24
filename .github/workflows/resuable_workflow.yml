@@ -19,5 +19,8 @@ jobs:
           echo "current branch: ${{ github.ref }}"
       - name: check out the repository
         uses: actions/checkout@v4
+        with:
+          repository: SSDENGI/github-actions-course-example-e2
+          ref: main
       - name: list files
         run: ls -la
